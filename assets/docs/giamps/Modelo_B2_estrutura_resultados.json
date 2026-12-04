@@ -1,0 +1,46 @@
+{
+  "id_contribuicao": "",
+  "pedidos": [
+    {
+      "id_pedido": "",
+      "descricao": "",
+      "tipo": "",
+      "ids_dispositivos": [],
+      "situacao_dispositivo": "",
+      "aspecto_da_proposta": "",
+      "condicoes_e_ressalvas": [],
+      "trechos_de_apoio": []
+    }
+  ],
+  "argumentos": [
+    {
+      "id_argumento": "",
+      "descricao": "",
+      "categorias": [],
+      "situacao_classificacao": "",
+      "ids_pedidos_associados": [],
+      "trechos_de_apoio": []
+    }
+  ],
+  "demais_manifestacoes_relevantes": [
+    {
+      "id_manifestacao": "",
+      "descricao": "",
+      "trechos_de_apoio": []
+    }
+  ],
+  "ambiguidades": [
+    {
+      "descricao": "",
+      "interpretacoes_plausiveis": [],
+      "ids_registros_afetados": [],
+      "trechos_de_apoio": []
+    }
+  ],
+  "limitacoes_da_analise": [
+    {
+      "descricao": "",
+      "informacoes_ou_registros_afetados": ""
+    }
+  ]
+}

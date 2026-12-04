@@ -1,0 +1,63 @@
+{
+  "id_contribuicao": "",
+  "informacoes_empiricas": [
+    {
+      "id_informacao": "",
+      "descricao": "",
+      "tipo_informacao": "",
+      "natureza_dos_resultados": "",
+      "valores": [
+        {
+          "indicador": "",
+          "valor_conforme_fonte": "",
+          "unidade_de_medida": null,
+          "forma_do_valor": "",
+          "contexto_do_valor": null
+        }
+      ],
+      "periodo_de_referencia": null,
+      "populacao_ou_segmento": null,
+      "abrangencia_geografica": null,
+      "hipoteses_condicoes_e_ressalvas": [],
+      "fontes_indicadas": [
+        {
+          "referencia_conforme_material": "",
+          "situacao_da_fonte": "",
+          "id_documento": null
+        }
+      ],
+      "origem_da_informacao": "",
+      "trechos_de_apoio": [
+        {
+          "id_documento": null,
+          "localizacao": null,
+          "tipo_de_apoio": "",
+          "conteudo_literal": ""
+        }
+      ],
+      "informacoes_nao_especificadas": []
+    }
+  ],
+  "ambiguidades": [
+    {
+      "descricao": "",
+      "interpretacoes_plausiveis": [],
+      "ids_registros_afetados": [],
+      "trechos_de_apoio": [
+        {
+          "id_documento": null,
+          "localizacao": null,
+          "tipo_de_apoio": "",
+          "conteudo_literal": ""
+        }
+      ]
+    }
+  ],
+  "limitacoes_da_analise": [
+    {
+      "descricao": "",
+      "ids_registros_afetados": [],
+      "informacoes_afetadas": null
+    }
+  ]
+}

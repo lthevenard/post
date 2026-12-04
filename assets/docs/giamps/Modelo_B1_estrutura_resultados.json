@@ -1,0 +1,28 @@
+{
+  "id_contribuicao": "",
+  "classificacoes_tematicas": [
+    {
+      "categoria": "",
+      "descricao": "",
+      "trechos_de_apoio": []
+    }
+  ],
+  "classificacoes_posicionamentos": [
+    {
+      "id_dispositivo": null,
+      "situacao_dispositivo": "",
+      "aspecto_da_proposta": "",
+      "categoria": "",
+      "descricao": "",
+      "condicoes_e_ressalvas": [],
+      "trechos_de_apoio": [],
+      "ambiguidades": []
+    }
+  ],
+  "limitacoes_da_analise": [
+    {
+      "descricao": "",
+      "informacoes_ou_classificacoes_afetadas": ""
+    }
+  ]
+}
