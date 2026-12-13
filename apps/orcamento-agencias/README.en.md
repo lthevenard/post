@@ -9,10 +9,13 @@ Dashboard for the study *Recursos em queda, obrigações em alta: a sustentabili
 
 ## Content
 
-- **Overview**: summary of the study, methodology, team and four indicators (executed expenditure, workforce, vacant positions and the weight of active staff).
-- **Budget**: authorized and executed expenditure (all agencies), change in executed expenditure by agency over the selected period, and composition of expenditure (active staff, other mandatory, discretionary) by agency.
+- **Overview**: opening sentence with notes (report and team), research context, key findings box and methodology.
+- **Budget trends**: authorized and executed expenditure (all agencies or one agency) and change in executed expenditure by agency over the selected period.
+- **Expenditure composition**: active staff, other mandatory and discretionary expenditure, with each group's share in the labels and in the tooltip.
 - **Workforce**: composition by employment status, change by agency, share of vacant positions (total and selected agency) and vacant positions by agency in the first and last year of the period.
 - **Budget and staff**: executed expenditure and workforce indexed to the first year of the period (total, one agency, or panels with all agencies) and the weight of mandatory expenditure and active staff in executed expenditure.
+
+Chart titles follow the pattern "Title: agency scope (period)".
 
 ## Files
 
@@ -26,7 +29,7 @@ Dashboard for the study *Recursos em queda, obrigações em alta: a sustentabili
 
 ## Data
 
-The source spreadsheets are in the project's `pessoal_e_orcamento` folder (`data_2025_08_11.xlsx` and `data_2025_08_18.xlsx`). The 11 August spreadsheet gives expenditure by group at a different price base from the one used in the report; the script checks that the difference is a constant factor and converts everything to 2024 reais, the report's base.
+The source spreadsheets are in the project's `pessoal_e_orcamento` folder (`data_2025_08_11.xlsx`, `data_2025_08_18.xlsx` and `despesas_full.xlsx`). Authorized expenditure by agency comes from the Siga Brasil microdata in `despesas_full.xlsx`, with the same exclusions as the study; the script checks that the sum across agencies matches the report's total authorized expenditure. The 11 August spreadsheet gives expenditure by group at a different price base from the one used in the report; the script checks that the difference is a constant factor and converts everything to 2024 reais, the report's base.
 
 To regenerate:
 

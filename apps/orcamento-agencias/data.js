@@ -42,13 +42,13 @@ export function somar(arrays) {
  * Expenditure series for one agency or for all agencies combined.
  * @param {object} data
  * @param {string} ag agency acronym or TODAS
- * @returns {{total:number[], pessoalAtivo:number[], outrasObrigatorias:number[], discricionarias:number[]}}
+ * @returns {{autorizada:number[], total:number[], pessoalAtivo:number[], outrasObrigatorias:number[], discricionarias:number[]}}
  */
 export function despesaDe(data, ag) {
   if (ag !== TODAS) return data.despesa.agencias[ag];
   const ags = Object.values(data.despesa.agencias);
   const out = {};
-  for (const k of ["total", "pessoalAtivo", "outrasObrigatorias", "discricionarias"]) {
+  for (const k of ["autorizada", "total", "pessoalAtivo", "outrasObrigatorias", "discricionarias"]) {
     out[k] = somar(ags.map((a) => a[k]));
   }
   return out;

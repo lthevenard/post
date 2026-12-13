@@ -9,10 +9,13 @@ Dashboard da pesquisa *Recursos em queda, obrigações em alta: a sustentabilida
 
 ## Conteúdo
 
-- **Apresentação**: resumo da pesquisa, metodologia, equipe e quatro indicadores (despesa executada, força de trabalho, cargos vagos e peso do pessoal ativo).
-- **Orçamento**: despesa autorizada e executada (todas as agências), variação da despesa executada por agência no intervalo escolhido e composição da despesa (pessoal ativo, outras obrigatórias, discricionárias) por agência.
+- **Apresentação**: frase de abertura com notas (relatório e equipe), contexto da pesquisa, quadro de principais achados e metodologia.
+- **Evolução do orçamento**: despesa autorizada e executada (todas as agências ou uma agência) e variação da despesa executada por agência no intervalo escolhido.
+- **Composição das despesas**: pessoal ativo, outras despesas obrigatórias e despesas discricionárias, com o percentual de cada grupo no rótulo e no tooltip.
 - **Força de trabalho**: composição por situação funcional, variação por agência, percentual de cargos vagos (total e agência escolhida) e cargos vagos por agência no primeiro e no último ano do intervalo.
 - **Orçamento e pessoal**: despesa executada e força de trabalho indexadas ao primeiro ano do intervalo (total, uma agência ou painéis com todas) e peso das despesas obrigatórias e do pessoal ativo na despesa executada.
+
+Títulos dos gráficos seguem o padrão "Título: escopo de agências (período)".
 
 ## Arquivos
 
@@ -26,7 +29,7 @@ Dashboard da pesquisa *Recursos em queda, obrigações em alta: a sustentabilida
 
 ## Dados
 
-As planilhas de origem estão na pasta `pessoal_e_orcamento` do projeto (`data_2025_08_11.xlsx` e `data_2025_08_18.xlsx`). A planilha de 11/08 traz as despesas por grupo numa base de preços diferente da usada no relatório; o script confere que a diferença é um fator constante e converte tudo para reais de 2024, a base do relatório.
+As planilhas de origem estão na pasta `pessoal_e_orcamento` do projeto (`data_2025_08_11.xlsx`, `data_2025_08_18.xlsx` e `despesas_full.xlsx`). A despesa autorizada por agência vem dos microdados do Siga Brasil em `despesas_full.xlsx`, com os mesmos recortes da pesquisa; o script confere que a soma das agências reproduz a despesa autorizada total do relatório. A planilha de 11/08 traz as despesas por grupo numa base de preços diferente da usada no relatório; o script confere que a diferença é um fator constante e converte tudo para reais de 2024, a base do relatório.
 
 Para regenerar:
 

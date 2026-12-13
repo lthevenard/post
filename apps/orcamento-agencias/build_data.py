@@ -8,7 +8,12 @@ Entradas (pasta pessoal_e_orcamento do projeto):
 - data_2025_08_11.xlsx: servidores por agência e situação funcional, despesas por
   agência e grupo de despesa, percentual de cargos vagos;
 - data_2025_08_18.xlsx: despesa autorizada e executada (total) e despesa executada
-  por agência, em R$ milhões de 2024 (IPCA), valores usados no relatório.
+  por agência, em R$ milhões de 2024 (IPCA), valores usados no relatório;
+- despesas_full.xlsx: microdados do Siga Brasil (aba "data"), usados para obter a
+  despesa autorizada de cada agência, com os mesmos recortes das tabelas da
+  pesquisa (sem reserva de contingência, recursos apenas supervisionados e as
+  ações 00QU e 00NY). A soma por agência reproduz a despesa autorizada total do
+  relatório.
 
 As despesas por grupo da planilha de 11/08 estão em outra base de preços (todos os
 valores são proporcionais aos da planilha de 18/08, com fator constante). O script
@@ -55,11 +60,38 @@ autorizada = exec_disp.loc["Despesa Autorizada", COLS].astype(float)
 executada = exec_disp.loc["Despesa Executada", COLS].astype(float)
 assert abs((total.sum() * fator - executada).abs().max()) < 1e-6
 
+# --- Despesa autorizada por agência (microdados) -----------------------------------
+from openpyxl import load_workbook
+
+wb = load_workbook(f"{SRC}/despesas_full.xlsx", read_only=True, data_only=True)
+linhas = wb["data"].iter_rows(values_only=True)
+cab = list(next(linhas))
+col = {nome: cab.index(nome) for nome in
+       ["Ano", "Agência (Ajustado)", "Ação (Cod/Desc)  (Ajustada)", "GND (Ajustado)", "Autorizado (2022)"]}
+registros = []
+for r in linhas:
+    try:
+        ano = int(r[col["Ano"]])
+    except (TypeError, ValueError):
+        continue
+    ag = r[col["Agência (Ajustado)"]]
+    if ano not in ANOS or ag not in agencias:
+        continue  # inclui a exclusão dos recursos "(Rec. Sup)" e de fundos como FUST/FUNTTEL
+    acao = str(r[col["Ação (Cod/Desc)  (Ajustada)"]] or "")
+    gnd = str(r[col["GND (Ajustado)"]] or "")
+    if re.search(r"00QU|00NY|OONY", acao) or "Reserva" in gnd:
+        continue
+    registros.append((ag, str(ano), float(r[col["Autorizado (2022)"]] or 0)))
+aut = pd.DataFrame(registros, columns=["ag", "ano", "v"]).groupby(["ag", "ano"])["v"].sum().unstack()
+aut = aut.reindex(index=agencias, columns=COLS).fillna(0) * fator
+assert (aut.sum() - autorizada).abs().max() < 0.05, "autorizada por agência não reproduz o total"
+
 r3 = lambda s: [round(float(v), 3) for v in s]
 despesa = {
     "autorizadaTotal": r3(autorizada),
     "agencias": {
         ag: {
+            "autorizada": r3(aut.loc[ag]),
             "total": r3(total.loc[ag] * fator),
             "pessoalAtivo": r3(ativos.loc[ag] * fator),
             "outrasObrigatorias": r3((obrig.loc[ag] - ativos.loc[ag]) * fator),

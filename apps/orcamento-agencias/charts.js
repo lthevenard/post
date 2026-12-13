@@ -114,21 +114,36 @@ export function figuraBarrasAgrupadas(anos, series, opts, ctx) {
 }
 
 /**
- * Stacked bars over years (composition).
+ * Stacked bars over years (composition). With `percentuais`, each segment gets a
+ * label with its share of the year's total, centered in the segment, and the
+ * hover shows the share in parentheses after the value.
  * @param {number[]} anos
- * @param {Array<{nome:string, valores:number[], cor:string}>} partes
+ * @param {Array<{nome:string, valores:number[], cor:string, corTexto?:string}>} partes
  * @param {number[]} total shown in the hover header
- * @param {{yTitle:string, hover:string, tickformat:string, rotuloTotal:string, hoverTotal:string}} opts
+ * @param {{yTitle:string, hover:string, tickformat:string, rotuloTotal:string, hoverTotal:string, percentuais?:boolean}} opts
  */
 export function figuraBarrasEmpilhadas(anos, partes, total, opts, ctx) {
-  const data = partes.map((p) => ({
-    type: "bar",
-    x: anos,
-    y: p.valores,
-    name: p.nome,
-    marker: { color: p.cor, line: { color: "#ffffff", width: 1.5 } },
-    hovertemplate: opts.hover,
-  }));
+  const data = partes.map((p) => {
+    const trace = {
+      type: "bar",
+      x: anos,
+      y: p.valores,
+      name: p.nome,
+      marker: { color: p.cor, line: { color: "#ffffff", width: 1.5 } },
+      hovertemplate: opts.hover,
+    };
+    if (opts.percentuais) {
+      trace.customdata = p.valores.map((v, i) => (total[i] ? v / total[i] : null));
+      trace.hovertemplate = `${opts.hover} (%{customdata:.1%})`;
+      trace.texttemplate = ctx.narrow ? "%{customdata:.0%}" : "%{customdata:.1%}";
+      trace.textposition = "inside";
+      trace.insidetextanchor = "middle";
+      // On narrow screens the bars are too thin for horizontal labels.
+      trace.textangle = ctx.narrow ? -90 : 0;
+      trace.textfont = { color: p.corTexto || "#ffffff", size: ctx.narrow ? 10 : 11 };
+    }
+    return trace;
+  });
   // Invisible trace carrying the total, so the unified hover lists it.
   data.push({
     type: "scatter",
@@ -145,6 +160,8 @@ export function figuraBarrasEmpilhadas(anos, partes, total, opts, ctx) {
     bargap: 0.3,
     legend: { ...baseLayout(ctx).legend, traceorder: "normal" },
     hovermode: "x unified",
+    // Labels that do not fit in their segment are hidden rather than shrunk.
+    uniformtext: { minsize: 8, mode: "hide" },
     xaxis: eixoAno(ctx),
     yaxis: eixo({ title: { text: opts.yTitle }, tickformat: opts.tickformat, rangemode: "tozero" }),
   });
@@ -201,7 +218,7 @@ export function figuraLinhas(anos, series, opts, ctx) {
  * dotted reference line for all agencies combined.
  * @param {Array<{ag:string, v:number}>} lista sorted from the largest fall
  * @param {number} vTodas
- * @param {{xTitle:string, rotuloTodas:string, nomes:Record<string,string>}} opts
+ * @param {{xTitle:string, rotuloTodas:string, nomes:Record<string,string>, siglas?:Record<string,string>}} opts
  */
 export function figuraVariacao(lista, vTodas, opts, ctx) {
   // Plotly draws the first category at the bottom; reverse so the largest fall is on top.
@@ -215,7 +232,7 @@ export function figuraVariacao(lista, vTodas, opts, ctx) {
     {
       type: "bar",
       orientation: "h",
-      y: itens.map((i) => i.ag),
+      y: itens.map((i) => opts.siglas?.[i.ag] || i.ag),
       x: itens.map((i) => i.v),
       marker: { color: itens.map((i) => (i.v >= 0 ? CORES.s2 : CORES.s1)) },
       text: itens.map((i) => pct(i.v)),
