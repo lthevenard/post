@@ -43,6 +43,7 @@ Este repositório hospeda meu site acadêmico estático bilíngue (PT/EN). O sit
 ## Apps Hospedados no Site
 
 - Lotteries — [README](apps/lotteries/README.pt.md)
+- Produção Normativa da Receita Federal — [README](apps/normas-receita/README.pt.md)
 
 ## Conceitos Centrais
 

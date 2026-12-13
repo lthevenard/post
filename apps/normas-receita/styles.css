@@ -1,0 +1,186 @@
+/* apps/normas-receita/styles.css */
+/* Light surface (as in the Lotteries app) with the blues of the original Shiny dashboard. */
+
+.nr-fullbleed{
+  --nr-ink:#0f172a;
+  --nr-dark:#051d45;
+  --nr-deep:#183d7a;
+  --nr-light:#3f8ccb;
+  --nr-ultra:#ebf3f9;
+  --nr-muted:#5b6474;
+  --nr-line:rgba(15,23,42,.12);
+
+  width:100vw;
+  margin-left:calc(50% - 50vw);
+  margin-right:calc(50% - 50vw);
+  padding:18px 16px 24px;
+}
+
+.nr-surface{
+  width:min(1280px, calc(100vw - 32px));
+  margin:0 auto;
+  background:#f7fafc;
+  color:var(--nr-ink);
+  border:1px solid var(--nr-line);
+  border-radius:16px;
+  box-shadow:0 12px 28px rgba(0,0,0,.18);
+  overflow:hidden;
+}
+
+.nr-surface a{color:var(--nr-deep);text-decoration:underline;text-decoration-color:rgba(24,61,122,.35);text-underline-offset:2px}
+.nr-surface a:hover{text-decoration-color:currentColor}
+
+/* Header ------------------------------------------------------------------ */
+.nr-header{
+  display:flex;justify-content:space-between;align-items:flex-start;gap:16px;
+  padding:20px 22px 14px;
+}
+.nr-title{margin:0;font-size:26px;line-height:1.2;color:var(--nr-dark);letter-spacing:-.02em}
+.nr-subtitle{margin:6px 0 0;color:var(--nr-muted);font-size:15px}
+.nr-surface .nr-link-btn{
+  flex:0 0 auto;
+  padding:8px 12px;border-radius:10px;
+  border:1px solid var(--nr-line);background:#fff;
+  color:var(--nr-deep);font-weight:600;font-size:14px;text-decoration:none;
+}
+.nr-surface .nr-link-btn:hover{background:var(--nr-ultra)}
+
+/* Tabs -------------------------------------------------------------------- */
+.nr-tabs{
+  display:flex;gap:4px;
+  padding:0 18px;
+  border-bottom:1px solid var(--nr-line);
+  overflow-x:auto;scrollbar-width:thin;
+}
+.nr-tab{
+  flex:0 0 auto;
+  appearance:none;border:0;background:none;cursor:pointer;
+  padding:10px 12px;margin-bottom:-1px;
+  font:inherit;font-size:15px;font-weight:600;color:var(--nr-muted);
+  border-bottom:3px solid transparent;
+}
+.nr-tab:hover{color:var(--nr-deep)}
+.nr-tab.is-active{color:var(--nr-deep);border-bottom-color:var(--nr-deep)}
+.nr-tab:focus-visible,.nr-subtab:focus-visible{outline:2px solid var(--nr-light);outline-offset:2px;border-radius:6px}
+
+/* Overview ------------------------------------------------------------------ */
+.nr-panel-intro{background:var(--nr-ultra)}
+.nr-intro{max-width:760px;margin:0 auto;padding:36px 22px 40px}
+.nr-kicker{
+  text-align:center;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-weight:700;color:var(--nr-deep);font-size:14px;letter-spacing:.02em;
+}
+.nr-intro h2{color:var(--nr-dark);font-size:24px;line-height:1.3;margin:12px 0 22px;text-align:center}
+.nr-intro p{font-size:16px;line-height:1.65;margin:0 0 14px}
+.nr-intro hr{border:0;border-top:1px solid var(--nr-line);margin:26px 0 18px}
+
+.nr-footnote{color:#6b7280;font-size:13.5px;line-height:1.55;margin:18px 0 0}
+
+/* Results layout -------------------------------------------------------------- */
+.nr-grid{
+  display:grid;grid-template-columns:270px minmax(0,1fr);gap:22px;
+  padding:20px 22px 26px;
+}
+.nr-sidebar{
+  align-self:start;position:sticky;top:12px;
+  background:#fff;border:1px solid var(--nr-line);border-radius:14px;
+  padding:16px;display:flex;flex-direction:column;gap:20px;
+}
+.nr-main{min-width:0}
+
+.nr-text h2{color:var(--nr-dark);font-size:21px;margin:2px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--nr-line)}
+.nr-text p{font-size:15.5px;line-height:1.65;margin:0 0 12px}
+
+/* Controls -------------------------------------------------------------------- */
+.nr-control{margin:0;padding:0;border:0;min-width:0}
+.nr-control-label{display:block;font-weight:700;color:var(--nr-dark);font-size:15px;margin:0 0 8px;padding:0}
+
+.nr-range-readout{font-variant-numeric:tabular-nums;font-weight:700;color:var(--nr-deep);margin-bottom:6px}
+.nr-range-slider{position:relative;height:26px}
+.nr-range-track,.nr-range-fill{position:absolute;top:50%;height:6px;margin-top:-3px;border-radius:999px}
+.nr-range-track{left:0;right:0;background:#dbe4ef}
+.nr-range-fill{background:var(--nr-deep)}
+.nr-range-slider input[type=range]{
+  position:absolute;left:0;top:0;width:100%;height:26px;margin:0;
+  background:none;pointer-events:none;
+  -webkit-appearance:none;appearance:none;
+}
+.nr-range-slider input[type=range]:focus{outline:none}
+.nr-range-slider input[type=range]::-webkit-slider-runnable-track{background:none;border:0;height:26px}
+.nr-range-slider input[type=range]::-moz-range-track{background:none;border:0}
+.nr-range-slider input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;appearance:none;pointer-events:auto;cursor:grab;
+  width:20px;height:20px;margin-top:3px;border-radius:50%;
+  background:#fff;border:2px solid var(--nr-deep);box-shadow:0 1px 3px rgba(0,0,0,.25);
+}
+.nr-range-slider input[type=range]::-moz-range-thumb{
+  pointer-events:auto;cursor:grab;
+  width:16px;height:16px;border-radius:50%;
+  background:#fff;border:2px solid var(--nr-deep);box-shadow:0 1px 3px rgba(0,0,0,.25);
+}
+.nr-range-slider input[type=range]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(63,140,203,.35)}
+.nr-range-slider input[type=range]:focus-visible::-moz-range-thumb{box-shadow:0 0 0 4px rgba(63,140,203,.35)}
+.nr-range-slider input[data-role=lo]{z-index:3}
+.nr-range-slider input[data-role=hi]{z-index:4}
+.nr-range-ends{display:flex;justify-content:space-between;font-size:12px;color:var(--nr-muted);margin-top:2px}
+
+.nr-checks{display:flex;flex-direction:column;gap:8px}
+.nr-check{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14.5px;line-height:1.3}
+.nr-check input{width:16px;height:16px;margin:0;accent-color:var(--nr-deep);flex:0 0 auto}
+.nr-swatch{width:18px;height:4px;border-radius:2px;background:var(--sw);flex:0 0 auto}
+
+.nr-select{
+  width:100%;padding:8px 10px;border-radius:10px;
+  border:1px solid var(--nr-line);background:#fff;color:var(--nr-ink);
+  font:inherit;font-size:15px;
+}
+
+/* Sub-tabs -------------------------------------------------------------------- */
+.nr-subtabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 6px}
+.nr-subtab{
+  appearance:none;cursor:pointer;font:inherit;font-size:14px;font-weight:600;
+  padding:7px 12px;border-radius:999px;
+  border:1px solid var(--nr-line);background:#fff;color:var(--nr-muted);
+}
+.nr-subtab:hover{color:var(--nr-deep)}
+.nr-subtab.is-active{background:var(--nr-deep);border-color:var(--nr-deep);color:#fff}
+
+/* Charts ---------------------------------------------------------------------- */
+.nr-chart{
+  margin:16px 0 0;padding:14px 14px 8px;
+  background:#fff;border:1px solid var(--nr-line);border-radius:14px;
+}
+.nr-chart-title{font-weight:700;color:var(--nr-dark);font-size:15.5px;line-height:1.35;text-align:center;margin:0 6px 4px}
+.nr-plot{min-height:200px}
+.nr-chart-note{color:#6b7280;font-size:13px;margin:4px 6px 6px}
+.nr-loading{
+  display:flex;align-items:center;justify-content:center;min-height:300px;
+  color:var(--nr-muted);font-size:14px;text-align:center;padding:0 16px;
+}
+.nr-error{color:#b91c1c}
+
+/* Footer ---------------------------------------------------------------------- */
+.nr-footer{
+  display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;
+  padding:14px 18px;background:var(--nr-deep);color:#fff;font-size:13px;
+}
+.nr-surface .nr-footer a{color:#b5d1e8;text-decoration:none}
+.nr-surface .nr-footer a:hover{text-decoration:underline}
+
+/* Responsive ------------------------------------------------------------------ */
+@media (max-width: 900px){
+  .nr-grid{grid-template-columns:1fr;gap:16px}
+  .nr-sidebar{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+}
+@media (max-width: 560px){
+  .nr-fullbleed{padding:10px 8px 18px}
+  .nr-surface{width:calc(100vw - 16px);border-radius:12px}
+  .nr-header{flex-direction:column;padding:16px 14px 10px}
+  .nr-title{font-size:22px}
+  .nr-tabs{padding:0 8px}
+  .nr-tab{font-size:14px;padding:10px 9px}
+  .nr-grid{padding:14px 12px 20px}
+  .nr-intro{padding:26px 16px 30px}
+  .nr-intro h2{font-size:20px}
+  .nr-chart{padding:10px 4px 6px}
+}

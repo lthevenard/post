@@ -1,5 +1,28 @@
 [
   {
+    "slug": "normas-receita",
+    "title": {
+      "pt": "Produção Normativa da Receita Federal",
+      "en": "Normative Production of the Federal Revenue of Brazil"
+    },
+    "description": {
+      "pt": "Dashboard com os resultados de uma pesquisa empírica sobre os atos normativos da Receita Federal do Brasil editados desde 1988: volume, extensão, interações e conteúdo.",
+      "en": "Dashboard presenting the results of an empirical study of the normative acts issued by the Federal Revenue of Brazil since 1988: volume, length, interactions and content."
+    },
+    "tags": {
+      "pt": [
+        "Regulação tributária",
+        "Pesquisa empírica"
+      ],
+      "en": [
+        "Tax regulation",
+        "Empirical research"
+      ]
+    },
+    "status": "version 1.0",
+    "posted": true
+  },
+  {
     "slug": "lotteries",
     "title": {
       "pt": "Simulador de Loterias",

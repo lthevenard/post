@@ -43,6 +43,7 @@ This repository hosts my bilingual (PT/EN) static academic website. The site is 
 ## Apps Hosted on the Site
 
 - Lotteries — [README](apps/lotteries/README.en.md)
+- Normative Production of the Federal Revenue of Brazil — [README](apps/normas-receita/README.en.md)
 
 ## Core Concepts
 

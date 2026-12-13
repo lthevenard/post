@@ -61,18 +61,6 @@
   },
   {
     "type": "book-chapter",
-    "subtype_pt": "Livro (organização)",
-    "subtype_en": "Edited volume",
-    "title": "Pensando o direito da regulação à luz da teoria da decisão: oportunidades, desafios e perspectivas",
-    "authors": ["Antônio José Maristrello Porto", "Paula da Cunha Duarte", "Lucas Thevenard"],
-    "date": "2024-01-01",
-    "publication": "Editora Lumen Juris",
-    "url": "https://direitorio.fgv.br/sites/default/files/arquivos/pensando-o-direito-da-regulacao-a-luz-da-teoria-da-decisao_ebook.pdf",
-    "lang": "pt",
-    "cv": false
-  },
-  {
-    "type": "book-chapter",
     "subtype_pt": "Livro",
     "subtype_en": "Book",
     "title": "Estratégias contra as Fake News",
