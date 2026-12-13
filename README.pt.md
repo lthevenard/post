@@ -43,7 +43,8 @@ Este repositório hospeda meu site acadêmico estático bilíngue (PT/EN). O sit
 ## Apps Hospedados no Site
 
 - Lotteries — [README](apps/lotteries/README.pt.md)
-- Produção Normativa da Receita Federal — [README](apps/normas-receita/README.pt.md)
+- Produção Normativa da Receita Federal (dashboard) — [README](apps/normas-receita/README.pt.md)
+- Orçamento e Força de Trabalho das Agências Reguladoras (dashboard) — [README](apps/orcamento-agencias/README.pt.md)
 
 ## Conceitos Centrais
 
@@ -271,11 +272,14 @@ Abaixo do texto do CV, o site mostra “Publicações selecionadas” usando ite
 
 Os apps são listados em `apps/apps.json` e carregados sob demanda por `apps/router.js`. Cada app vive em sua própria pasta e deve exportar uma função `mountApp(mount, { lang })` em `apps/<slug>/index.js`.
 
+A página `#/pt/apps` divide o catálogo em duas seções, **Apps** e **Dashboards**, conforme o campo `kind` de cada item: `"app"` (padrão, se o campo faltar) ou `"dashboard"` (painéis de pesquisa). A ordem dentro de cada seção é a do arquivo.
+
 Exemplo de item do catálogo:
 
 ```
 {
   "slug": "lotteries",
+  "kind": "app",
   "title": { "pt": "Simulador de Loterias", "en": "Lottery Simulator" },
   "description": { "pt": "...", "en": "..." },
   "tags": { "pt": ["..."], "en": ["..."] },
@@ -287,7 +291,7 @@ Exemplo de item do catálogo:
 
 1. Crie `apps/<slug>/index.js` com `export async function mountApp(mount, { lang }) { ... }`.
 2. Coloque quaisquer assets dentro da pasta do app.
-3. Registre o app em `apps/apps.json`.
+3. Registre o app em `apps/apps.json` (com `"kind": "dashboard"` se for um dashboard).
 4. Adicione um README específico dentro da pasta do app, se necessário.
 
 ## Checklist de Manutenção

@@ -14,7 +14,7 @@ export const CORES = {
   portarias: "rgb(252, 109, 249)",
   instrucoes: "rgb(189, 106, 230)",
   resolucoes: "rgb(20, 0, 250)",
-  outros: "rgb(33, 21, 71)",
+  outros: "rgb(128, 128, 128)",
   media: "rgb(222, 0, 36)",
   mediaBorda: "rgb(115, 1, 20)",
   dever: "#bd6ae6",
@@ -31,7 +31,7 @@ export const CORES = {
 export const CORES_INTERACAO = {
   total: CORES.universo,
   passiva: CORES.portarias,
-  ativa: CORES.outros,
+  ativa: "rgb(33, 21, 71)",
 };
 
 const FONTE =
@@ -134,32 +134,40 @@ export function figuraNumeroAtos(series, T, ctx) {
 }
 
 /**
- * Mean number of words per year: total plus selected types (markers).
+ * Mean number of words per year. The universe (all acts) is optional; each
+ * selected type is drawn as a dashed line with markers.
+ * @param {{total:{anos,valores}|null, tipos:Array<{tipo:string, serie:{anos,valores}}>}} series
  */
 export function figuraMediaPalavras(series, T, ctx) {
   const data = [
-    {
-      x: series.total.anos,
-      y: series.total.valores,
-      type: "scatter",
-      mode: "lines+markers",
-      name: T.tamanho.graficoMedia.total,
-      line: { color: CORES.universo, width: 4 },
-      marker: { color: CORES.universo, size: 8 },
-      hovertemplate: "%{y:,.0f}",
-    },
+    ...(series.total
+      ? [
+          {
+            x: series.total.anos,
+            y: series.total.valores,
+            type: "scatter",
+            mode: "lines+markers",
+            name: T.tamanho.graficoMedia.total,
+            line: { color: CORES.universo, width: 4 },
+            marker: { color: CORES.universo, size: 8 },
+            hovertemplate: "%{y:,.0f}",
+          },
+        ]
+      : []),
     ...series.tipos.map(({ tipo, serie }) => ({
       x: serie.anos,
       y: serie.valores,
       type: "scatter",
-      mode: "markers",
+      mode: "lines+markers",
       name: T.tipos[tipo],
-      marker: { color: CORES[tipo], size: 7, opacity: 0.8 },
+      line: { color: CORES[tipo], width: 2, dash: "dash" },
+      marker: { color: CORES[tipo], size: 6 },
       hovertemplate: "%{y:,.0f}",
     })),
   ];
   const layout = baseLayout(ctx, {
     hovermode: "x unified",
+    showlegend: true,
     xaxis: eixoAno({ title: { text: T.eixoAno } }),
     yaxis: eixo({ title: { text: T.tamanho.graficoMedia.eixoY }, tickformat: ",.0f" }),
   });

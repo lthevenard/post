@@ -15,7 +15,39 @@ function isAppPosted(app) {
 }
 
 /**
- * Renders the Apps index page.
+ * Catalog sections, in display order. Each item goes to the section named by
+ * its `kind` field; items without `kind` are treated as "app".
+ */
+const SECTIONS = [
+  {
+    kind: "app",
+    title: { pt: "Apps", en: "Apps" },
+    intro: {
+      pt: "Ferramentas interativas, como simuladores e exercícios.",
+      en: "Interactive tools, such as simulators and exercises.",
+    },
+  },
+  {
+    kind: "dashboard",
+    title: { pt: "Dashboards", en: "Dashboards" },
+    intro: {
+      pt: "Painéis com dados e resultados das minhas pesquisas.",
+      en: "Dashboards presenting data and results from my research.",
+    },
+  },
+];
+
+/**
+ * Section kind of a catalog item ("app" when missing or unknown).
+ * @param {object} app
+ * @returns {string}
+ */
+function appKind(app) {
+  return SECTIONS.some(s => s.kind === app?.kind) ? app.kind : "app";
+}
+
+/**
+ * Renders the Apps index page, with one section per kind (apps, dashboards).
  * @param {HTMLElement} mount
  * @param {{route: string}} ctx
  * @returns {Promise<void>}
@@ -24,12 +56,40 @@ export async function renderAppsIndex(mount, { route }) {
   const lang = route.startsWith("/en") ? "en" : "pt";
   const apps = (await loadAppsCatalog()).filter(isAppPosted);
 
-  const title = lang === "en" ? "Apps" : "Apps";
+  const title = lang === "en" ? "Apps and dashboards" : "Apps e dashboards";
   const intro = lang === "en"
-    ? "Interactive tools hosted inside this site."
-    : "Ferramentas interativas hospedadas dentro deste site.";
+    ? "Interactive tools and research dashboards hosted inside this site."
+    : "Ferramentas interativas e dashboards de pesquisa hospedados dentro deste site.";
 
-  const list = apps.map(a => `
+  const sections = SECTIONS
+    .map(s => ({ ...s, items: apps.filter(a => appKind(a) === s.kind) }))
+    .filter(s => s.items.length)
+    .map(s => `
+      <section class="card apps-section" id="apps-${s.kind}">
+        <h2 class="apps-section-title">${s.title[lang]}</h2>
+        <p class="muted">${s.intro[lang]}</p>
+        <ul class="list">${renderAppItems(s.items, lang)}</ul>
+      </section>
+    `)
+    .join("");
+
+  mount.innerHTML = `
+    <section class="card">
+      <h1>${title}</h1>
+      <p>${intro}</p>
+    </section>
+    ${sections}
+  `;
+}
+
+/**
+ * Renders the list items of the Apps index.
+ * @param {Array<object>} apps
+ * @param {"pt"|"en"} lang
+ * @returns {string}
+ */
+function renderAppItems(apps, lang) {
+  return apps.map(a => `
     <li class="list-item stacked apps-item">
       <div class="apps-row">
         <div class="primary">
@@ -49,14 +109,6 @@ export async function renderAppsIndex(mount, { route }) {
       </div>
     </li>
   `).join("");
-
-  mount.innerHTML = `
-    <section class="card">
-      <h1>${title}</h1>
-      <p>${intro}</p>
-      <ul class="list">${list}</ul>
-    </section>
-  `;
 }
 
 /**

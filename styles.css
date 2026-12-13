@@ -120,6 +120,10 @@ code,pre{background:#0b1220;border:1px solid var(--border);border-radius:10px;pa
   margin-top: 8px;
 }
 
+/* Apps index: sections (apps, dashboards) */
+.apps-section-title{margin:0 0 4px;font-size:1.35rem}
+.apps-section > .muted{margin:0 0 16px;color:var(--muted)}
+
 /* Apps index: open button */
 .apps-item{
   align-items: center;

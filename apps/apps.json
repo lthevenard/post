@@ -1,6 +1,31 @@
 [
   {
+    "slug": "orcamento-agencias",
+    "kind": "dashboard",
+    "title": {
+      "pt": "Orçamento e Força de Trabalho das Agências Reguladoras",
+      "en": "Budget and Workforce of Brazil's Regulatory Agencies"
+    },
+    "description": {
+      "pt": "Dashboard com os resultados da pesquisa do Regulação em Números sobre as despesas e o quadro de pessoal das 11 agências reguladoras federais, de 2015 a 2024.",
+      "en": "Dashboard presenting the results of the Regulação em Números study on the expenditure and staff of Brazil's 11 federal regulatory agencies, 2015–2024."
+    },
+    "tags": {
+      "pt": [
+        "Agências reguladoras",
+        "Orçamento público"
+      ],
+      "en": [
+        "Regulatory agencies",
+        "Public budget"
+      ]
+    },
+    "status": "version 1.0",
+    "posted": true
+  },
+  {
     "slug": "normas-receita",
+    "kind": "dashboard",
     "title": {
       "pt": "Produção Normativa da Receita Federal",
       "en": "Normative Production of the Federal Revenue of Brazil"

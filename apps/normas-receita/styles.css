@@ -128,6 +128,10 @@
 .nr-check{display:flex;align-items:center;gap:8px;cursor:pointer;font-size:14.5px;line-height:1.3}
 .nr-check input{width:16px;height:16px;margin:0;accent-color:var(--nr-deep);flex:0 0 auto}
 .nr-swatch{width:18px;height:4px;border-radius:2px;background:var(--sw);flex:0 0 auto}
+.nr-swatch[data-estilo=grosso]{height:5px}
+.nr-swatch[data-estilo=tracejado]{height:3px;border-radius:0;background:repeating-linear-gradient(90deg,var(--sw) 0 6px,transparent 6px 9px)}
+.nr-swatch[data-estilo=pontilhado]{height:3px;border-radius:0;background:repeating-linear-gradient(90deg,var(--sw) 0 3px,transparent 3px 5px)}
+.nr-control[hidden]{display:none}
 
 .nr-select{
   width:100%;padding:8px 10px;border-radius:10px;

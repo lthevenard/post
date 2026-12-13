@@ -177,10 +177,12 @@ function criarIntervaloAnos({ min, max, labels, onChange }) {
 }
 
 /**
- * Group of checkboxes with color swatches.
- * @param {{titulo:string, itens:Array<{id:string, rotulo:string, cor:string}>, onChange:Function}} opts
+ * Group of checkboxes with color swatches. `estilo` draws the swatch like the
+ * chart line ("solido", "grosso", "tracejado" or "pontilhado"); `marcados`
+ * lists the ids checked at start (all of them when omitted).
+ * @param {{titulo:string, itens:Array<{id:string, rotulo:string, cor:string, estilo?:string}>, marcados?:string[], onChange:Function}} opts
  */
-function criarCaixas({ titulo, itens, onChange }) {
+function criarCaixas({ titulo, itens, marcados, onChange }) {
   const el = h(`
     <fieldset class="nr-control nr-checks">
       <legend class="nr-control-label">${titulo}</legend>
@@ -188,8 +190,8 @@ function criarCaixas({ titulo, itens, onChange }) {
         .map(
           (it) => `
         <label class="nr-check">
-          <input type="checkbox" value="${it.id}" checked>
-          <span class="nr-swatch" style="--sw:${it.cor}"></span>
+          <input type="checkbox" value="${it.id}" ${!marcados || marcados.includes(it.id) ? "checked" : ""}>
+          <span class="nr-swatch" data-estilo="${it.estilo || "solido"}" style="--sw:${it.cor}"></span>
           <span>${it.rotulo}</span>
         </label>`
         )
@@ -358,12 +360,24 @@ export async function mountApp(mount, { lang }) {
       labels: T.controles,
       onChange: () => atualizarTamanho(),
     });
+    // Number of acts: the total is always shown; all types start checked.
     tam.tipos = criarCaixas({
       titulo: T.controles.tipos,
-      itens: TIPOS.map((t) => ({ id: t, rotulo: T.tipos[t], cor: CORES[t] })),
+      itens: TIPOS.map((t) => ({ id: t, rotulo: T.tipos[t], cor: CORES[t], estilo: "pontilhado" })),
       onChange: () => atualizarTamanho(),
     });
-    P.sidebar.append(tam.anos.el, tam.tipos.el);
+    // Average length: the universe is optional; it starts with ordinances only.
+    tam.tiposMedia = criarCaixas({
+      titulo: T.controles.tipos,
+      itens: [
+        { id: "universo", rotulo: S.graficoMedia.total, cor: CORES.universo, estilo: "grosso" },
+        ...TIPOS.map((t) => ({ id: t, rotulo: T.tipos[t], cor: CORES[t], estilo: "tracejado" })),
+      ],
+      marcados: ["universo", "portarias"],
+      onChange: () => atualizarTamanho(),
+    });
+    tam.tiposMedia.el.hidden = true;
+    P.sidebar.append(tam.anos.el, tam.tipos.el, tam.tiposMedia.el);
 
     P.main.append(textoPrincipal(S));
     const sub = h(`
@@ -391,6 +405,8 @@ export async function mountApp(mount, { lang }) {
       });
       tam.gNumero.hidden = tam.subaba !== "numero";
       tam.extensao.hidden = tam.subaba !== "extensao";
+      tam.tipos.el.hidden = tam.subaba !== "numero";
+      tam.tiposMedia.el.hidden = tam.subaba !== "extensao";
       atualizarTamanho();
     });
   }
@@ -398,8 +414,8 @@ export async function mountApp(mount, { lang }) {
   function atualizarTamanho() {
     if (!data || panels.tamanho.root.hidden) return;
     const range = tam.anos.valor();
-    const tiposSel = tam.tipos.valor();
-    const sel = TIPOS.map((t, i) => [t, i]).filter(([t]) => tiposSel.includes(t));
+    const marcados = (tam.subaba === "numero" ? tam.tipos : tam.tiposMedia).valor();
+    const sel = TIPOS.map((t, i) => [t, i]).filter(([t]) => marcados.includes(t));
     if (tam.subaba === "numero") {
       const series = {
         total: contagemPorAno(data.atos, range),
@@ -409,7 +425,7 @@ export async function mountApp(mount, { lang }) {
     } else {
       const total = mediaPalavrasPorAno(data.atos, range);
       const series = {
-        total,
+        total: marcados.includes("universo") ? total : null,
         tipos: sel.map(([t, i]) => ({ tipo: t, serie: mediaPalavrasPorAno(data.atos, range, i) })),
       };
       desenhar(tam.gMedia, figuraMediaPalavras(series, T, ctx()), "extensao-media-atos-receita");
@@ -440,7 +456,12 @@ export async function mountApp(mount, { lang }) {
     });
     inter.parciais = criarCaixas({
       titulo: T.controles.scores,
-      itens: ["passiva", "ativa"].map((k) => ({ id: k, rotulo: I.series[k], cor: CORES_INTERACAO[k] })),
+      itens: ["passiva", "ativa"].map((k) => ({
+        id: k,
+        rotulo: I.series[k],
+        cor: CORES_INTERACAO[k],
+        estilo: "pontilhado",
+      })),
       onChange: () => atualizarInteracao(),
     });
     P.sidebar.append(inter.anos.el, inter.parciais.el);

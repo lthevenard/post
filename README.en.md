@@ -43,7 +43,8 @@ This repository hosts my bilingual (PT/EN) static academic website. The site is 
 ## Apps Hosted on the Site
 
 - Lotteries — [README](apps/lotteries/README.en.md)
-- Normative Production of the Federal Revenue of Brazil — [README](apps/normas-receita/README.en.md)
+- Normative Production of the Federal Revenue of Brazil (dashboard) — [README](apps/normas-receita/README.en.md)
+- Budget and Workforce of Brazil's Regulatory Agencies (dashboard) — [README](apps/orcamento-agencias/README.en.md)
 
 ## Core Concepts
 
@@ -271,11 +272,14 @@ Below the CV text, the site shows “Selected publications” using entries that
 
 Apps are listed in `apps/apps.json` and are lazy‑loaded by `apps/router.js`. Each app lives in its own folder and must export a `mountApp(mount, { lang })` function from `apps/<slug>/index.js`.
 
+The `#/en/apps` page splits the catalog into two sections, **Apps** and **Dashboards**, according to each item's `kind` field: `"app"` (the default when the field is missing) or `"dashboard"` (research dashboards). Within each section, items keep the file order.
+
 Example catalog entry:
 
 ```
 {
   "slug": "lotteries",
+  "kind": "app",
   "title": { "pt": "Simulador de Loterias", "en": "Lottery Simulator" },
   "description": { "pt": "...", "en": "..." },
   "tags": { "pt": ["..."], "en": ["..."] },
@@ -287,7 +291,7 @@ Example catalog entry:
 
 1. Create `apps/<slug>/index.js` with `export async function mountApp(mount, { lang }) { ... }`.
 2. Add any assets inside the app folder.
-3. Register the app in `apps/apps.json`.
+3. Register the app in `apps/apps.json` (with `"kind": "dashboard"` if it is a dashboard).
 4. Add a separate README inside the app folder if needed.
 
 ## Maintenance Checklist

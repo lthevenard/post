@@ -82,7 +82,7 @@ const PT = {
     graficoMedia: {
       titulo: "Extensão média dos atos normativos editados pela Receita Federal, por tipo",
       eixoY: "Número de palavras dos atos normativos",
-      total: "Todos (universo)",
+      total: "Todos os atos (universo)",
     },
     graficoBox: {
       titulo: "Extensão dos atos normativos editados pela Receita Federal",
