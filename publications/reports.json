@@ -1,6 +1,54 @@
 [
   {
     "type": "report",
+    "subtype_pt": "Guia",
+    "subtype_en": "Guide",
+    "title": "Fundamentos para o Uso de IA em Mecanismos de Participação Social – Volume I",
+    "authors": ["Lucas Thevenard", "Natasha Schmitt Caccia Salinas", "Luiz Felipe Monteiro Seixas"],
+    "date": "2026-12-07",
+    "publication": "FGV Direito Rio – SCPR/MDIC",
+    "url": "https://lthevenard.github.io/post/assets/docs/giamps/Vol_I_Fundamentos.pdf",
+    "lang": "pt",
+    "cv": true
+  },
+  {
+    "type": "report",
+    "subtype_pt": "Guia",
+    "subtype_en": "Guide",
+    "title": "Uso de IA em Mecanismos de Participação Social: Aplicações – Volume II",
+    "authors": ["Lucas Thevenard", "Natasha Schmitt Caccia Salinas", "Luiz Felipe Monteiro Seixas"],
+    "date": "2026-12-07",
+    "publication": "FGV Direito Rio – SCPR/MDIC",
+    "url": "https://lthevenard.github.io/post/assets/docs/giamps/Vol_II_Aplicacoes.pdf",
+    "lang": "pt",
+    "cv": true
+  },
+  {
+    "type": "report",
+    "subtype_pt": "Guia",
+    "subtype_en": "Guide",
+    "title": "Using AI in Public Participation: Foundations and Applications",
+    "authors": ["Lucas Thevenard", "Natasha Schmitt Caccia Salinas", "Luiz Felipe Monteiro Seixas"],
+    "date": "2026-12-07",
+    "publication": "FGV Rio Law – SCPR/MDIC",
+    "url": "https://lthevenard.github.io/post/assets/docs/giamps/Vol_en_foundations_and_applications.pdf",
+    "lang": "en",
+    "cv": true
+  },
+  {
+    "type": "report",
+    "subtype_pt": "Guia",
+    "subtype_en": "Guide",
+    "title": "Guia de orientações para elaboração, revisão e aperfeiçoamento da Agenda Regulatória",
+    "authors": ["Lucas Thevenard"],
+    "date": "2026-04-01",
+    "publication": "Portal da Regulação – MDIC (Cooperação Técnica BID/MDIC)",
+    "url": "https://portalreg.mdic.gov.br/app/uploads/Governanca_Regulatoria_Guia_de_Orientacoes_Elaboracao_Revisao_e_Aperfeicoamento_e7f49006d6.pdf",
+    "lang": "pt",
+    "cv": true
+  },
+  {
+    "type": "report",
     "subtype_pt": "Relatório",
     "subtype_en": "Report",
     "title": "Ferramentas de Melhoria Regulatória no Setor de Seguros",

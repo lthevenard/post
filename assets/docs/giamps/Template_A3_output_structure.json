@@ -1,0 +1,63 @@
+{
+  "comment_id": "",
+  "empirical_information": [
+    {
+      "information_id": "",
+      "description": "",
+      "information_type": "",
+      "nature_of_results": "",
+      "values": [
+        {
+          "indicator": "",
+          "value_as_reported": "",
+          "unit_of_measurement": null,
+          "value_form": "",
+          "value_context": null
+        }
+      ],
+      "reference_period": null,
+      "population_or_segment": null,
+      "geographic_scope": null,
+      "assumptions_conditions_and_caveats": [],
+      "cited_sources": [
+        {
+          "reference_as_given": "",
+          "source_status": "",
+          "document_id": null
+        }
+      ],
+      "information_origin": "",
+      "supporting_excerpts": [
+        {
+          "document_id": null,
+          "location": null,
+          "support_type": "",
+          "verbatim_content": ""
+        }
+      ],
+      "unspecified_information": []
+    }
+  ],
+  "ambiguities": [
+    {
+      "description": "",
+      "plausible_interpretations": [],
+      "affected_record_ids": [],
+      "supporting_excerpts": [
+        {
+          "document_id": null,
+          "location": null,
+          "support_type": "",
+          "verbatim_content": ""
+        }
+      ]
+    }
+  ],
+  "analysis_limitations": [
+    {
+      "description": "",
+      "affected_record_ids": [],
+      "affected_information": null
+    }
+  ]
+}

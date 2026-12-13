@@ -1,7 +1,7 @@
 <h1 class="cv-title">Lucas Thevenard</h1>
 
 <p><b style="color:#9cc8ff">Affiliation:</b> FGV Rio Law — PhD Program in Regulatory Law</p>
-<p><b style="color:#9cc8ff">Current position:</b> Researcher and Teaching Assistant</p>
+<p><b style="color:#9cc8ff">Current position:</b> Researcher and Assistant Professor</p>
 <p><b style="color:#9cc8ff">Research interests:</b> Public participation in regulation; Regulatory Impact Analysis (RIA); regulatory complexity; evidence-based governance; empirical legal studies; NLP and computational methods applied to regulation</p>
 
 <br>
@@ -42,7 +42,7 @@ My work combines legal research with quantitative and computational methods, inc
   <em style="color:#b3b3b3; font-size:90%;">2020–present</em>  
   <span style="font-size: 90%">Research on empirical regulatory studies, public participation, regulatory improvement tools, and public policy analysis, with an emphasis on quantitative and computational methods.</span>
 
-- <span style="color:var(--link)"><b>Professor</b> — FGV Rio Law</span>  
+- <span style="color:var(--link)"><b>Assistant Professor</b> — FGV Rio Law</span>  
   <em style="color:#b3b3b3; font-size:90%;">2022–present</em>  
   <span style="color:var(--link); font-size:90%;">Decision Theory</span>  
   <span style="font-size: 90%">Focus on risk, uncertainty, decision-making under limited information, and applications of game theory to law and regulation.</span>  

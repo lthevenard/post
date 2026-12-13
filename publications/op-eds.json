@@ -1,10 +1,140 @@
 [
   {
     "type": "op-ed",
+    "title": "O endividamento das famílias na agenda prudencial do Banco Central",
+    "authors": ["Laura Oliboni", "Lucas Thevenard"],
+    "date": "2026-12-09",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/o-endividamento-das-familias-na-agenda-prudencial-do-banco-central",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Depois do Master, o Banco Central tenta devolver o risco a quem vende o CDB",
+    "authors": ["Lucas Thevenard"],
+    "date": "2026-10-28",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/depois-do-master-o-banco-central-tenta-devolver-o-risco-a-quem-vende-o-cdb",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Securitização e os pontos cegos da informação de crédito",
+    "authors": ["Lucas Thevenard"],
+    "date": "2026-10-14",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/securitizacao-e-os-pontos-cegos-da-informacao-de-credito",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "A regulação financeira sob pressão orçamentária",
+    "authors": ["Natasha Schmitt Caccia Salinas", "Caio Assumpção", "Lucas Thevenard"],
+    "date": "2026-09-30",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/a-regulacao-financeira-sob-pressao-orcamentaria",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Da simples divulgação à comparabilidade do GRSAC",
+    "authors": ["Laura Oliboni", "Lucas Thevenard"],
+    "date": "2026-09-16",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/da-simples-divulgacao-a-comparabilidade-do-grsac",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Um nível neutro positivo para o colchão contracíclico no Brasil?",
+    "authors": ["Lucas Thevenard"],
+    "date": "2026-08-05",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/um-nivel-neutro-positivo-para-o-colchao-contraciclico-no-brasil",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Entre a estabilidade e a inovação: a importância do equilíbrio na regulação financeira",
+    "authors": ["Antônio José Maristrello Porto", "Gustavo de Santana", "Laura Oliboni", "Lucas Thevenard"],
+    "date": "2026-07-22",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/entre-a-estabilidade-e-a-inovacao-a-importancia-do-equilibrio-na-regulacao-financeira",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Período eleitoral não deve comprometer a transparência regulatória",
+    "authors": ["Natasha Schmitt Caccia Salinas", "Lucas Thevenard"],
+    "date": "2026-07-14",
+    "publication": "Consultor Jurídico (Conjur)",
+    "url": "https://www.conjur.com.br/2026-jul-14/periodo-eleitoral-nao-deve-comprometer-a-transparencia-regulatoria/",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "O dilema da regulação do uso de IA pelas instituições financeiras",
+    "authors": ["Antônio José Maristrello Porto", "Lucas Thevenard", "Gustavo de Santana"],
+    "date": "2026-06-24",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/o-dilema-da-regulacao-do-uso-de-ia-pelas-instituicoes-financeiras",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Ciberresiliência: a nova camada da supervisão financeira",
+    "authors": ["Lucas Thevenard", "Laura Oliboni"],
+    "date": "2026-06-10",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/colunas/fronteiras-regulacao-financeira/ciberresiliencia-a-nova-camada-da-supervisao-financeira",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "Justiça gratuita para todos ou para quem precisa?",
+    "authors": ["Armando Castelar Pinheiro", "Antônio José Maristrello Porto", "Lucas Thevenard"],
+    "date": "2026-05-25",
+    "publication": "Estadão",
+    "url": "https://portal.fgv.br/artigos/justica-gratuita-para-todos-ou-para-quem-precisa",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
+    "title": "When Law Speaks Loudest",
+    "authors": ["Lucas Thevenard"],
+    "date": "2026-05-19",
+    "publication": "The Regulatory Review",
+    "url": "https://www.theregreview.org/2026/05/19/thevenard-when-law-speaks-loudest/",
+    "lang": "en",
+    "cv": true
+  },
+  {
+    "type": "op-ed",
+    "title": "A persistência dos juros altos e a promessa do open finance",
+    "authors": ["Antônio José Maristrello Porto", "Lucas Thevenard"],
+    "date": "2026-03-29",
+    "publication": "Consultor Jurídico (Conjur)",
+    "url": "https://www.conjur.com.br/2026-mar-29/a-persistencia-dos-juros-altos-e-a-promessa-do-open-finance/",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
     "title": "Can Regulators Do More with Less? Brazil’s Federal Agencies Under Budget and Workforce Pressure",
     "authors": ["Natasha Schmitt Caccia Salinas", "Lucas Thevenard", "Caio Assumpção", "Jeane Santos Ribeiro"],
     "date": "2026-03-24",
-    "publication": "Regulatory Studies Center – Commenatries & Insights",
+    "publication": "Regulatory Studies Center – Commentaries & Insights",
     "url": "https://regulatorystudies.columbian.gwu.edu/can-regulators-do-more-less-brazils-federal-agencies-under-budget-and-workforce-pressure",
     "lang": "en",
     "cv": true
@@ -24,7 +154,7 @@
     "title": "AI as a Research Assistant for Regulatory Studies – a Methodological Note",
     "authors": ["Lucas Thevenard"],
     "date": "2026-02-16",
-    "publication": "Regulatory Studies Center – Commenatries & Insights",
+    "publication": "Regulatory Studies Center – Commentaries & Insights",
     "url": "https://regulatorystudies.columbian.gwu.edu/ai-research-assistant-regulatory-studies-methodological-note",
     "lang": "en",
     "cv": true
@@ -94,7 +224,7 @@
     "title": "How Many Are Too Few? Analyzing the Diversity of Regulatory Options Considered in Brazilian RIAs",
     "authors": ["Natasha Schmitt Caccia Salinas", "Lucas Thevenard", "Flávio Saab"],
     "date": "2025-03-27",
-    "publication": "Regulatory Studies Center – Commenatries & Insights",
+    "publication": "Regulatory Studies Center – Commentaries & Insights",
     "url": "https://regulatorystudies.columbian.gwu.edu/how-many-are-too-few-analyzing-diversity-regulatory-options-considered-brazilian-rias",
     "lang": "en",
     "cv": true
@@ -141,10 +271,20 @@
   },
   {
     "type": "op-ed",
+    "title": "A hora e a vez da governança nas agências estaduais",
+    "authors": ["Eduardo Jordão", "Lucas Thevenard", "Bernardo Padula Schwaitzer"],
+    "date": "2024-10-23",
+    "publication": "Jota",
+    "url": "https://www.jota.info/opiniao-e-analise/artigos/a-hora-e-a-vez-da-governanca-nas-agencias-estaduais",
+    "lang": "pt",
+    "cv": false
+  },
+  {
+    "type": "op-ed",
     "title": "Regulatory Impact Analysis in Brazil: An Assessment of Exemptions and Ex Post Reviews",
     "authors": ["Natasha Schmitt Caccia Salinas", "Lucas Thevenard"],
     "date": "2024-10-23",
-    "publication": "Regulatory Studies Center – Commenatries & Insights",
+    "publication": "Regulatory Studies Center – Commentaries & Insights",
     "url": "https://regulatorystudies.columbian.gwu.edu/regulatory-impact-analysis-brazil-assessment-exemptions-and-ex-post-reviews",
     "lang": "en",
     "cv": true

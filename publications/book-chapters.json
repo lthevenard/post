@@ -3,6 +3,18 @@
     "type": "book-chapter",
     "subtype_pt": "Livro",
     "subtype_en": "Book",
+    "title": "Teoria da Tomada de Decisão Regulatória",
+    "authors": ["Antônio José Maristrello Porto", "Nuno Garoupa", "Sérgio Ribeiro da Costa Werlang", "Lucas Thevenard", "Paula da Cunha Duarte"],
+    "date": "2026-01-01",
+    "publication": "Editora Fórum",
+    "url": "https://www.martinsfontespaulista.com.br/teoria-da-tomada-de-decisao-regulatoria-1229058/p",
+    "lang": "pt",
+    "cv": true
+  },
+  {
+    "type": "book-chapter",
+    "subtype_pt": "Livro",
+    "subtype_en": "Book",
     "title": "Arbitragens com o Poder Público: dados sobre os casos da União e dos estados de RJ e SP",
     "authors": ["Eduardo Jordão", "Lucas Thevenard", "Nilo Sérgio Gaião Santos", "Soraya Maurity"],
     "date": "2025-05-09",
@@ -46,6 +58,18 @@
     "url": "https://direitorio.fgv.br/publicacao/agencias-reguladoras-estaduais-pesquisa-empirica-sobre-sua-maturidade-institucional",
     "lang": "pt",
     "cv": true
+  },
+  {
+    "type": "book-chapter",
+    "subtype_pt": "Livro (organização)",
+    "subtype_en": "Edited volume",
+    "title": "Pensando o direito da regulação à luz da teoria da decisão: oportunidades, desafios e perspectivas",
+    "authors": ["Antônio José Maristrello Porto", "Paula da Cunha Duarte", "Lucas Thevenard"],
+    "date": "2024-01-01",
+    "publication": "Editora Lumen Juris",
+    "url": "https://direitorio.fgv.br/sites/default/files/arquivos/pensando-o-direito-da-regulacao-a-luz-da-teoria-da-decisao_ebook.pdf",
+    "lang": "pt",
+    "cv": false
   },
   {
     "type": "book-chapter",

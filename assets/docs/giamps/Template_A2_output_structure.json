@@ -1,0 +1,46 @@
+{
+  "comment_id": "",
+  "requests": [
+    {
+      "request_id": "",
+      "description": "",
+      "type": "",
+      "provision_ids": [],
+      "provision_status": "",
+      "proposal_aspect": "",
+      "conditions_and_caveats": [],
+      "supporting_excerpts": []
+    }
+  ],
+  "arguments": [
+    {
+      "argument_id": "",
+      "description": "",
+      "categories": [],
+      "classification_status": "",
+      "associated_request_ids": [],
+      "supporting_excerpts": []
+    }
+  ],
+  "other_relevant_statements": [
+    {
+      "statement_id": "",
+      "description": "",
+      "supporting_excerpts": []
+    }
+  ],
+  "ambiguities": [
+    {
+      "description": "",
+      "plausible_interpretations": [],
+      "affected_record_ids": [],
+      "supporting_excerpts": []
+    }
+  ],
+  "analysis_limitations": [
+    {
+      "description": "",
+      "affected_information_or_records": ""
+    }
+  ]
+}

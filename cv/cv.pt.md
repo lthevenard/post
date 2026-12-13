@@ -1,4 +1,4 @@
-<h1 class="cv-title"> Lucas Thevenard</h2>
+<h1 class="cv-title">Lucas Thevenard</h1>
 
 <b style="color:#9cc8ff">Afiliação:</b> FGV Direito Rio — Programa de Doutorado em Direito da Regulação
 

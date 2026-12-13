@@ -1,0 +1,28 @@
+{
+  "comment_id": "",
+  "thematic_classifications": [
+    {
+      "category": "",
+      "description": "",
+      "supporting_excerpts": []
+    }
+  ],
+  "position_classifications": [
+    {
+      "provision_id": null,
+      "provision_status": "",
+      "proposal_aspect": "",
+      "category": "",
+      "description": "",
+      "conditions_and_caveats": [],
+      "supporting_excerpts": [],
+      "ambiguities": []
+    }
+  ],
+  "analysis_limitations": [
+    {
+      "description": "",
+      "affected_information_or_classifications": ""
+    }
+  ]
+}
