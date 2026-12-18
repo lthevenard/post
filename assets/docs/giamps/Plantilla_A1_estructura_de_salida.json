@@ -1,0 +1,28 @@
+{
+  "id_comentario": "",
+  "clasificaciones_tematicas": [
+    {
+      "categoria": "",
+      "descripcion": "",
+      "fragmentos_de_respaldo": []
+    }
+  ],
+  "clasificaciones_posiciones": [
+    {
+      "id_disposicion": null,
+      "situacion_disposicion": "",
+      "aspecto_de_la_propuesta": "",
+      "categoria": "",
+      "descripcion": "",
+      "condiciones_y_salvedades": [],
+      "fragmentos_de_respaldo": [],
+      "ambiguedades": []
+    }
+  ],
+  "limitaciones_del_analisis": [
+    {
+      "descripcion": "",
+      "informacion_o_clasificaciones_afectadas": ""
+    }
+  ]
+}

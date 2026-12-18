@@ -1,0 +1,63 @@
+{
+  "id_comentario": "",
+  "informacion_empirica": [
+    {
+      "id_informacion": "",
+      "descripcion": "",
+      "tipo_informacion": "",
+      "naturaleza_de_los_resultados": "",
+      "valores": [
+        {
+          "indicador": "",
+          "valor_segun_fuente": "",
+          "unidad_de_medida": null,
+          "forma_del_valor": "",
+          "contexto_del_valor": null
+        }
+      ],
+      "periodo_de_referencia": null,
+      "poblacion_o_segmento": null,
+      "alcance_geografico": null,
+      "supuestos_condiciones_y_salvedades": [],
+      "fuentes_citadas": [
+        {
+          "referencia_segun_material": "",
+          "situacion_de_la_fuente": "",
+          "id_documento": null
+        }
+      ],
+      "origen_de_la_informacion": "",
+      "fragmentos_de_respaldo": [
+        {
+          "id_documento": null,
+          "ubicacion": null,
+          "tipo_de_respaldo": "",
+          "contenido_literal": ""
+        }
+      ],
+      "informacion_no_especificada": []
+    }
+  ],
+  "ambiguedades": [
+    {
+      "descripcion": "",
+      "interpretaciones_plausibles": [],
+      "ids_registros_afectados": [],
+      "fragmentos_de_respaldo": [
+        {
+          "id_documento": null,
+          "ubicacion": null,
+          "tipo_de_respaldo": "",
+          "contenido_literal": ""
+        }
+      ]
+    }
+  ],
+  "limitaciones_del_analisis": [
+    {
+      "descripcion": "",
+      "ids_registros_afectados": [],
+      "informacion_afectada": null
+    }
+  ]
+}

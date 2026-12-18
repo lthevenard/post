@@ -1,0 +1,46 @@
+{
+  "id_comentario": "",
+  "solicitudes": [
+    {
+      "id_solicitud": "",
+      "descripcion": "",
+      "tipo": "",
+      "ids_disposiciones": [],
+      "situacion_disposicion": "",
+      "aspecto_de_la_propuesta": "",
+      "condiciones_y_salvedades": [],
+      "fragmentos_de_respaldo": []
+    }
+  ],
+  "argumentos": [
+    {
+      "id_argumento": "",
+      "descripcion": "",
+      "categorias": [],
+      "situacion_clasificacion": "",
+      "ids_solicitudes_asociadas": [],
+      "fragmentos_de_respaldo": []
+    }
+  ],
+  "otras_manifestaciones_relevantes": [
+    {
+      "id_manifestacion": "",
+      "descripcion": "",
+      "fragmentos_de_respaldo": []
+    }
+  ],
+  "ambiguedades": [
+    {
+      "descripcion": "",
+      "interpretaciones_plausibles": [],
+      "ids_registros_afectados": [],
+      "fragmentos_de_respaldo": []
+    }
+  ],
+  "limitaciones_del_analisis": [
+    {
+      "descripcion": "",
+      "informacion_o_registros_afectados": ""
+    }
+  ]
+}
